@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#ffe14d">
+<title>Happy Birthday Syifa! 🎂</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="floaties" aria-hidden="true"></div>
+<canvas id="confetti"></canvas>
+
+<section id="gate">
+  <div class="gift" id="giftBtn" role="button" tabindex="0" aria-label="Buka kado">🎁</div>
+  <p id="gateText"></p>
+  <p class="tap">👆 tap kadonya</p>
+</section>
+
+<main id="main" hidden>
+  <header class="hero">
+    <p class="small">Pengumuman penting dari seluruh alam semesta:</p>
+    <h1><span id="typed"></span><span class="caret">|</span></h1>
+    <div class="age">
+      <div class="age-num" id="ageNum">0</div>
+      <div class="bar"><i id="ageBar"></i></div>
+      <p class="small" id="ageText">Menghitung umur...</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>Make a wish dulu, jangan yang aneh-aneh</h2>
+    <div class="cake"><div class="candles" id="candles"></div><div class="cake-body">🎂</div></div>
+    <div class="row">
+      <button class="btn" id="micBtn">Tiup beneran 🎤</button>
+      <button class="btn ghost" id="blowBtn">Males, pencet aja</button>
+    </div>
+    <p id="wishText" class="small"></p>
+  </section>
+
+  <section>
+    <h2> 🤍</h2>
+    <p class="small">Scroll pelan-pelan ya. Ada yang mau faizz inget bareng syifa.</p>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
+  <section>
+    <h2>Ramalan <span class="n2"></span> tahun ini 🔮</h2>
+    <div class="crystal" id="crystal">🔮</div>
+    <p class="fortune" id="fortune">Tap bola kristalnya.</p>
+  </section>
+
+  <section>
+    <h2>Kartu rahasia 💌</h2>
+    <p class="small">Gosok kartunya pakai jari. Isinya dari hati.</p>
+    <div class="scratch">
+      <div class="scratch-text" id="scratchText"></div>
+      <canvas id="scratch"></canvas>
+    </div>
+    <div class="row" style="margin-top:1.2rem"><button class="btn" id="nextCard" hidden>Kartu lain 💌</button></div>
+  </section>
+
+  <section>
+    <h2> (foto-foto lucu yang aku curi🤫)</h2>
+    <div class="gallery" id="gallery"></div>
+    <p class="small">Tap foto untuk memperbesar</p>
+  </section>
+
+  <section class="final">
+    <h2>Pesan dari aku</h2>
+    <p id="ucapan" class="letter"></p>
+    <p class="small">Pertanyaan terakhir: mau tambah umur?</p>
+    <div class="row" id="choices">
+      <button class="btn" id="yesBtn">Mau dong 🥳</button>
+      <button class="btn ghost" id="noBtn">Gak mau 😭</button>
+    </div>
+    <p id="finalText" class="small"></p>
+  </section>
+
+  <footer>Dibuat dengan penuh cinta (dan sedikit kekacauan) 💖</footer>
+</main>
+
+<div id="lightbox" hidden><img alt=""><p></p></div>
+<button id="musicBtn" aria-label="Putar atau jeda musik" hidden>🎵</button>
+<audio id="bgm" loop></audio>
+<script src="script.js"></script>
+</body>
+</html>
